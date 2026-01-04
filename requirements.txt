@@ -1,0 +1,38 @@
+# Platform Chat - 平台人格群聊系统
+# Python 3.10+
+
+# === Web框架 ===
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# === 核心依赖 ===
+gradio>=4.0.0  # 可选，用于旧版UI
+httpx>=0.25.0
+pydantic>=2.0.0
+
+# === LLM API ===
+openai>=1.0.0  # 兼容DeepSeek API
+zhipuai>=2.0.0  # 智谱GLM API (可选)
+
+# === 语音合成 ===
+aiohttp>=3.9.0  # Fish Audio API
+aiofiles>=23.0.0
+
+# === 数据处理 ===
+numpy>=1.24.0
+pandas>=2.0.0
+
+# === 工具 ===
+python-dotenv>=1.0.0  # 环境变量
+loguru>=0.7.0  # 日志
+rich>=13.0.0  # 终端美化
+
+# === 可选：本地语音 ===
+# edge-tts>=6.1.0  # 微软Edge TTS (免费)
+# pyttsx3>=2.90  # 本地TTS
+
+# === 开发依赖 ===
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+isort>=5.12.0
