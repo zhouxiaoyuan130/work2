@@ -2,6 +2,7 @@
 # Python 3.10+
 
 # === Web框架 ===
+streamlit>=1.28.0  # Streamlit Cloud 部署
 fastapi>=0.109.0
 uvicorn[standard]>=0.27.0
 
@@ -27,8 +28,8 @@ python-dotenv>=1.0.0  # 环境变量
 loguru>=0.7.0  # 日志
 rich>=13.0.0  # 终端美化
 
-# === 可选：本地语音 ===
-# edge-tts>=6.1.0  # 微软Edge TTS (免费)
+# === 语音合成 ===
+edge-tts>=6.1.0  # 微软Edge TTS (免费，Streamlit使用)
 # pyttsx3>=2.90  # 本地TTS
 
 # === 开发依赖 ===

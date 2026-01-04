@@ -808,7 +808,10 @@ def main():
     
     # 处理发送
     if send_clicked and user_input:
-        asyncio.run(handle_send_message(user_input))
+        try:
+            asyncio.run(handle_send_message(user_input))
+        except Exception as e:
+            st.error(f"处理消息时出错: {e}")
         st.rerun()
 
 async def handle_send_message(user_input: str):
